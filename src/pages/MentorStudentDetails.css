@@ -1,0 +1,577 @@
+.mentor-details-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+.mentor-details-content {
+  flex: 1;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Loading / Error states */
+.mdet-loading,
+.mdet-error {
+  padding: 40px;
+  text-align: center;
+  color: #666;
+  font-size: 15px;
+}
+
+.mdet-error p {
+  color: #c62828;
+  margin-bottom: 16px;
+}
+
+/* Back button */
+.mdet-back-link {
+  background: none;
+  border: none;
+  color: #b71c1c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 6px;
+  display: inline-block;
+  text-decoration: underline;
+}
+
+.mdet-back-link:hover {
+  color: #7f0000;
+}
+
+.mdet-back-btn {
+  background: #b71c1c;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.mdet-back-btn:hover {
+  background: #7f0000;
+}
+
+/* Header */
+.mdet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #c62828;
+  margin: 0 0 4px;
+}
+
+.page-subtitle {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* Status pill */
+.mdet-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #e8f5e9;
+  text-align: right;
+}
+
+.mdet-pill-label {
+  display: block;
+  font-size: 11px;
+  color: #2e7d32;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.mdet-pill-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1b5e20;
+}
+
+/* Student info card */
+.student-info-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid #ffcccc;
+  box-shadow: 0 2px 10px rgba(255, 0, 0, 0.08);
+  margin-bottom: 18px;
+}
+
+.student-info-card h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #b71c1c;
+}
+
+/* Info grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px 24px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.info-item label {
+  font-weight: 600;
+  color: #b71c1c;
+  margin-bottom: 2px;
+}
+
+.info-item span {
+  color: #333333;
+}
+
+/* Bottom sections grid */
+.mdet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+/* Shared card style */
+.mdet-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  border: 1px solid #ffcccc;
+  box-shadow: 0 2px 8px rgba(255, 0, 0, 0.08);
+}
+
+.mdet-card h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #b71c1c;
+}
+
+.mdet-muted {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* ── Marks Table ── */
+.mdet-marks-table-wrap {
+  overflow-x: auto;
+}
+
+.mdet-marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.mdet-marks-table th {
+  background: #fce4e4;
+  color: #b71c1c;
+  font-weight: 600;
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 2px solid #ffcccc;
+}
+
+.mdet-marks-table td {
+  padding: 7px 10px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+}
+
+.mdet-marks-table tbody tr:hover {
+  background: #fff5f5;
+}
+
+.mdet-subject-name {
+  font-weight: 600;
+  color: #444;
+  max-width: 160px;
+  word-break: break-word;
+}
+
+/* ── Meetings List ── */
+.mdet-meetings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.mdet-meeting-item {
+  border: 1px solid #f5cccc;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #fff9f9;
+}
+
+.mdet-meeting-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.mdet-meeting-topic {
+  font-weight: 600;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Status badges */
+.mdet-status-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.mdet-status-badge.mdet-status-scheduled {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.mdet-status-badge.mdet-status-completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.mdet-status-badge.mdet-status-cancelled {
+  background: #fce4e4;
+  color: #b71c1c;
+}
+
+.mdet-meeting-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 4px;
+}
+
+.mdet-meeting-note {
+  font-size: 12px;
+  color: #555;
+  margin: 4px 0 0;
+}
+
+.mdet-feedback-box {
+  margin-top: 6px;
+  padding: 8px 10px;
+  background: #e8f5e9;
+  border-radius: 6px;
+  border-left: 3px solid #2e7d32;
+  font-size: 12px;
+  color: #1b5e20;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mentor-details-content {
+    padding: 16px;
+  }
+
+  .mdet-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .mdet-pill {
+    align-self: stretch;
+    text-align: left;
+  }
+
+  .mdet-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ══════════════════════════════════
+   ANALYTICS SECTION
+══════════════════════════════════ */
+.mdet-analytics-section {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px 24px;
+  border: 1px solid #ffcccc;
+  box-shadow: 0 2px 12px rgba(255, 0, 0, 0.07);
+  margin-top: 0;
+}
+
+.mdet-analytics-heading {
+  margin-bottom: 18px;
+}
+
+.mdet-analytics-heading h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #b71c1c;
+  margin: 0 0 4px;
+}
+
+.mdet-analytics-heading p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+/* KPI Row */
+.mdet-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.mdet-kpi-card {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 3px solid var(--accent, #6366f1);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s;
+}
+
+.mdet-kpi-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.mdet-kpi-icon-wrap {
+  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mdet-kpi-icon {
+  font-size: 18px;
+}
+
+.mdet-kpi-label {
+  display: block;
+  font-size: 10px;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.mdet-kpi-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e1b4b;
+  line-height: 1;
+}
+
+/* Tabs */
+.mdet-ana-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 5px;
+  width: fit-content;
+  border: 1px solid #f0f0f0;
+}
+
+.mdet-ana-tab {
+  padding: 7px 18px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: capitalize;
+}
+
+.mdet-ana-tab:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.mdet-ana-tab.active {
+  background: #b71c1c;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(183, 28, 28, 0.25);
+}
+
+/* Section */
+.mdet-ana-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Grid */
+.mdet-ana-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Cards inside analytics */
+.mdet-ana-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+  transition: box-shadow 0.2s;
+}
+
+.mdet-ana-card:hover {
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.09);
+}
+
+.mdet-ana-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+/* Chart */
+.mdet-ana-chart-wrap {
+  position: relative;
+  height: 220px;
+}
+
+/* Table */
+.mdet-ana-table-wrap {
+  overflow-y: auto;
+  max-height: 240px;
+}
+
+.mdet-ana-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.mdet-ana-table thead tr {
+  background: #f9fafb;
+}
+
+.mdet-ana-table th {
+  text-align: left;
+  padding: 8px 12px;
+  font-weight: 600;
+  color: #6b7280;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.mdet-ana-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #374151;
+}
+
+.mdet-ana-table tbody tr:hover {
+  background: #fff5f5;
+}
+
+/* Badge */
+.mdet-ana-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.mdet-ana-badge.good {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.mdet-ana-badge.avg {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.mdet-ana-badge.fail {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Progress */
+.mdet-progress-wrap {
+  position: relative;
+  height: 14px;
+  background: #f3f4f6;
+  border-radius: 7px;
+  overflow: hidden;
+  min-width: 90px;
+}
+
+.mdet-progress-bar {
+  height: 100%;
+  border-radius: 7px;
+  transition: width 0.5s ease;
+}
+
+.mdet-progress-label {
+  position: absolute;
+  right: 5px;
+  top: 0;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 14px;
+  color: #374151;
+}
+
+/* Empty state */
+.mdet-ana-empty {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 13px;
+  padding: 28px 0;
+}
+
+@media (max-width: 768px) {
+  .mdet-ana-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .mdet-ana-tabs {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .mdet-kpi-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mdet-analytics-section {
+    padding: 16px;
+  }
+}

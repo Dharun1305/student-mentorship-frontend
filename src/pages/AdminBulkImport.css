@@ -1,0 +1,519 @@
+/* AdminBulkImport.css */
+.abi-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+/* ── Header ── */
+.abi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.abi-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin: 0;
+}
+
+.abi-subtitle {
+    color: #6b7280;
+    margin: 0.25rem 0 0;
+    font-size: 0.9rem;
+}
+
+.abi-sample-btn {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1.5px solid #a7f3d0;
+    border-radius: 10px;
+    padding: 0.65rem 1.2rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.abi-sample-btn:hover {
+    background: #dcfce7;
+    border-color: #6ee7b7;
+}
+
+/* ── Card ── */
+.abi-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+    animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.abi-card-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #374151;
+    margin: 0 0 1rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 2px solid #f3f4f6;
+}
+
+.abi-card-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.2rem;
+}
+
+.abi-card-title-row .abi-card-title {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+/* ── Role Tabs ── */
+.abi-role-tabs {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1.1rem;
+    flex-wrap: wrap;
+}
+
+.abi-role-tab {
+    padding: 0.55rem 1.2rem;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    background: #f9fafb;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: capitalize;
+}
+
+.abi-role-tab:hover {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.abi-role-tab.active {
+    background: #6366f1;
+    color: #fff;
+    border-color: #6366f1;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.25);
+}
+
+/* ── Column hint ── */
+.abi-col-hint {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.abi-hint-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-right: 0.25rem;
+}
+
+.abi-col-tag {
+    font-size: 0.78rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 20px;
+    background: #f3f4f6;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.abi-col-tag.required {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* ── Drop zone ── */
+.abi-dropzone {
+    border: 2px dashed #d1d5db;
+    border-radius: 12px;
+    padding: 2.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #fafafa;
+}
+
+.abi-dropzone:hover {
+    border-color: #6366f1;
+    background: #f5f3ff;
+}
+
+.abi-dropzone.dragging {
+    border-color: #6366f1;
+    background: #eef2ff;
+}
+
+.abi-dropzone.has-file {
+    border-style: solid;
+    border-color: #10b981;
+    background: #f0fdf4;
+}
+
+.abi-drop-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.abi-drop-prompt p {
+    margin: 0.25rem 0;
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+.abi-drop-sub {
+    color: #9ca3af !important;
+    font-size: 0.82rem !important;
+}
+
+.abi-browse {
+    color: #6366f1;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.abi-file-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.abi-file-icon {
+    font-size: 2rem;
+}
+
+.abi-file-name {
+    font-weight: 600;
+    color: #111827;
+    font-size: 0.95rem;
+}
+
+.abi-file-rows {
+    font-size: 0.82rem;
+    color: #6b7280;
+}
+
+.abi-clear-btn {
+    background: #fee2e2;
+    color: #991b1b;
+    border: none;
+    border-radius: 8px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.abi-clear-btn:hover {
+    background: #fecaca;
+}
+
+/* ── Preview Badges ── */
+.abi-preview-badges {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.abi-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.abi-badge.green {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.abi-badge.red {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* ── Validation box ── */
+.abi-validation-box {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.abi-validation-box h4 {
+    margin: 0 0 0.6rem;
+    font-size: 0.88rem;
+    color: #92400e;
+}
+
+.abi-val-row {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 0.3rem;
+    font-size: 0.82rem;
+    flex-wrap: wrap;
+}
+
+.abi-val-row-num {
+    font-weight: 600;
+    color: #374151;
+    white-space: nowrap;
+}
+
+.abi-val-errors {
+    color: #b45309;
+}
+
+/* ── Table ── */
+.abi-table-wrap {
+    overflow-x: auto;
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 1.25rem;
+}
+
+.abi-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+    min-width: 600px;
+}
+
+.abi-table thead tr {
+    background: #f9fafb;
+    position: sticky;
+    top: 0;
+}
+
+.abi-table th {
+    text-align: left;
+    padding: 8px 10px;
+    font-weight: 600;
+    color: #6b7280;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid #f3f4f6;
+}
+
+.abi-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #f3f4f6;
+    color: #374151;
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.abi-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.abi-table tr.tr-success {
+    background: #f0fdf4;
+}
+
+.abi-table tr.tr-error {
+    background: #fff1f2;
+}
+
+.abi-table tr.tr-warn {
+    background: #fffbeb;
+}
+
+.abi-result-badge {
+    font-size: 0.77rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.abi-result-badge.success {
+    color: #065f46;
+}
+
+.abi-result-badge.error {
+    color: #991b1b;
+}
+
+.abi-result-badge.warn {
+    color: #92400e;
+}
+
+.abi-result-badge.pending {
+    color: #9ca3af;
+}
+
+/* ── Import row ── */
+.abi-import-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-top: 0.75rem;
+    border-top: 1px solid #f3f4f6;
+}
+
+.abi-import-info {
+    font-size: 0.9rem;
+    color: #374151;
+}
+
+.abi-skip-note {
+    color: #b45309;
+    font-size: 0.85rem;
+    margin-left: 0.4rem;
+}
+
+.abi-import-btn {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 0.8rem 2rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: opacity 0.2s, transform 0.15s;
+    white-space: nowrap;
+}
+
+.abi-import-btn:hover:not(:disabled) {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.abi-import-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.abi-again-btn {
+    background: linear-gradient(135deg, #10b981, #059669);
+    margin-left: auto;
+}
+
+/* ── Spinner inside button ── */
+.abi-btn-spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: abi-spin 0.7s linear infinite;
+}
+
+@keyframes abi-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ── Summary ── */
+.abi-summary {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f3f4f6;
+    flex-wrap: wrap;
+}
+
+.abi-sum-card {
+    border-radius: 12px;
+    padding: 0.8rem 1.4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100px;
+}
+
+.abi-sum-card.green {
+    background: #d1fae5;
+}
+
+.abi-sum-card.red {
+    background: #fee2e2;
+}
+
+.abi-sum-num {
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.abi-sum-card.green .abi-sum-num {
+    color: #065f46;
+}
+
+.abi-sum-card.red .abi-sum-num {
+    color: #991b1b;
+}
+
+.abi-sum-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.abi-sum-card.green .abi-sum-label {
+    color: #047857;
+}
+
+.abi-sum-card.red .abi-sum-label {
+    color: #b91c1c;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+    .abi-header {
+        flex-direction: column;
+    }
+
+    .abi-import-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .abi-dropzone {
+        padding: 1.5rem;
+    }
+}

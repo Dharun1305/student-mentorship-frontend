@@ -1,0 +1,18 @@
+.tutor-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb; /* same neutral background as other dashboards */
+}
+
+.tutor-content {
+  flex: 1;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Mobile padding tweak */
+@media (max-width: 768px) {
+  .tutor-content {
+    padding: 16px;
+  }
+}

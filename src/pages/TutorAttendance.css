@@ -1,0 +1,709 @@
+/* TutorAttendance.css — redesigned for grid table entry */
+
+/* ── Controls bar ── */
+.ta-controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 1rem;
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e2e8f0;
+}
+
+.ta-controls-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.ta-ctrl-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.ta-ctrl-select,
+.ta-ctrl-input {
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    color: #1e293b;
+    background: #f8fafc;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.ta-ctrl-select:focus,
+.ta-ctrl-input:focus {
+    border-color: #2e7d32;
+    background: #fff;
+}
+
+.ta-ctrl-wide {
+    min-width: 200px;
+}
+
+.ta-ctrl-year {
+    width: 90px;
+}
+
+.ta-ctrl-fill {
+    width: 90px;
+}
+
+.ta-fill-wrap {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+}
+
+.ta-fill-btn {
+    padding: 0.5rem 0.85rem;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1.5px solid #a7d7a9;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.ta-fill-btn:hover {
+    background: #c8e6c9;
+}
+
+/* ── Entry card header ── */
+.ta-entry-card {
+    padding: 0 !important;
+}
+
+.ta-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.ta-entry-title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.ta-subject-pill {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 20px;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ta-month-pill {
+    background: #f0fdf4;
+    color: #15803d;
+    border-radius: 20px;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.ta-entry-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+/* ── Save All button ── */
+.ta-save-all-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.6rem 1.4rem;
+    background: linear-gradient(135deg, #2e7d32, #1b5e20);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.15s;
+    white-space: nowrap;
+}
+
+.ta-save-all-btn:hover:not(:disabled) {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.ta-save-all-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ta-btn-spin {
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: ta-spin 0.7s linear infinite;
+    display: inline-block;
+}
+
+@keyframes ta-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.ta-inline-msg {
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+}
+
+.ta-inline-msg-success {
+    background: #f0fdf4;
+    color: #15803d;
+}
+
+.ta-inline-msg-error {
+    background: #fff1f2;
+    color: #be123c;
+}
+
+.ta-no-subject {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    padding: 2.5rem 1rem;
+}
+
+/* ── Entry Table ── */
+.ta-entry-table-wrap {
+    overflow-x: auto;
+    max-height: 520px;
+    overflow-y: auto;
+}
+
+.ta-entry-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    min-width: 780px;
+}
+
+.ta-entry-table thead tr {
+    background: #f8fafc;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.ta-entry-table th {
+    padding: 10px 10px;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.ta-entry-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.ta-entry-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* column width hints */
+.ta-th-no {
+    width: 36px;
+}
+
+.ta-th-name {
+    min-width: 160px;
+}
+
+.ta-th-reg {
+    width: 110px;
+}
+
+.ta-th-sec {
+    width: 60px;
+}
+
+.ta-th-total {
+    width: 110px;
+}
+
+.ta-th-att {
+    width: 120px;
+}
+
+.ta-th-pct {
+    width: 60px;
+}
+
+.ta-th-note {
+    min-width: 140px;
+}
+
+.ta-th-status {
+    width: 110px;
+}
+
+.ta-td-no {
+    color: #94a3b8;
+    font-size: 0.78rem;
+    text-align: center;
+}
+
+.ta-td-name {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.ta-td-reg {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-family: monospace;
+}
+
+.ta-td-sec {
+    text-align: center;
+}
+
+
+.ta-td-pct {
+    text-align: center;
+}
+
+
+.ta-student-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-right: 0.5rem;
+    flex-shrink: 0;
+}
+
+/* ── Cell inputs ── */
+.ta-cell-input {
+    width: 100%;
+    padding: 0.4rem 0.5rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    color: #1e293b;
+    background: #fafafa;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+    box-sizing: border-box;
+}
+
+.ta-cell-input:focus {
+    border-color: #2e7d32;
+    background: #fff;
+}
+
+.ta-cell-err {
+    border-color: #ef4444 !important;
+    background: #fff1f2 !important;
+}
+
+.ta-cell-note {
+    min-width: 120px;
+}
+
+/* Row states */
+.ta-row-saved {
+    background: #f0fdf4;
+}
+
+.ta-row-error {
+    background: #fff1f2;
+}
+
+.ta-row-skipped {
+    background: #fafafa;
+}
+
+/* Per-row status badge */
+.ta-row-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.18rem 0.6rem;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.ta-row-badge.saved {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ta-row-badge.error {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ta-row-badge.skipped {
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+.ta-row-badge.pending {
+    color: #cbd5e1;
+}
+
+/* footer summary row */
+.ta-foot-row {
+    background: #f8fafc;
+    border-top: 2px solid #e2e8f0;
+    font-weight: 700;
+    font-size: 0.82rem;
+    color: #475569;
+}
+
+.ta-foot-label {
+    padding: 8px 10px;
+}
+
+.ta-foot-num {
+    padding: 8px 10px;
+    text-align: center;
+    color: #1e293b;
+}
+
+/* ── Records viewer header ── */
+.ta-records-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.ta-records-filters {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.ta-filter-sel {
+    padding: 0.4rem 0.6rem;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    background: #f8fafc;
+    color: #1e293b;
+    outline: none;
+}
+
+.ta-filter-sel:focus {
+    border-color: #2e7d32;
+}
+
+/* ── Shared kept styles ── */
+.ta-table-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0;
+}
+
+.ta-count {
+    background: #e2e8f0;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.65rem;
+    border-radius: 20px;
+}
+
+.ta-table-wrap {
+    overflow-x: auto;
+}
+
+.ta-empty {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    padding: 1.5rem 0;
+    text-align: center;
+}
+
+.ta-fraction {
+    font-weight: 600;
+    color: #334155;
+}
+
+.ta-note-cell {
+    max-width: 180px;
+    font-size: 0.8rem;
+    color: #64748b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ta-dash {
+    color: #cbd5e1;
+}
+
+/* ── Badges ── */
+.ta-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.ta-badge-good {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ta-badge-warn {
+    background: #fef9c3;
+    color: #a16207;
+}
+
+.ta-badge-bad {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ta-badge-none {
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+/* ── Delete button ── */
+.ta-del-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    padding: 0.3rem 0.65rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.ta-del-btn:hover {
+    background: #fecaca;
+}
+
+/* ── Status & message ── */
+.ta-msg {
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.ta-msg-success {
+    background: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid #bbf7d0;
+}
+
+.ta-msg-error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .ta-controls-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ta-ctrl-wide {
+        min-width: 100%;
+    }
+
+    .ta-entry-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ta-records-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ── Inline edit row (records table) ── */
+.ta-rec-editing {
+    background: #eff6ff !important;
+    box-shadow: inset 3px 0 0 #3b82f6;
+}
+
+/* Attended / Total pair of inputs side-by-side */
+.ta-edit-pair {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.ta-edit-slash {
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Compact inputs inside edit cells */
+.ta-rec-input {
+    width: 64px;
+    padding: 0.35rem 0.45rem;
+    border: 1.5px solid #93c5fd;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    color: #1e293b;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.ta-rec-input:focus {
+    border-color: #3b82f6;
+}
+
+.ta-rec-note {
+    width: 130px;
+}
+
+/* Buttons + error text in the action cell */
+.ta-edit-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    align-items: flex-start;
+}
+
+.ta-edit-err {
+    font-size: 0.72rem;
+    color: #b91c1c;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Normal view: Edit + Del side by side */
+.ta-rec-btns {
+    display: flex;
+    gap: 0.35rem;
+}
+
+/* Edit button */
+.ta-edit-btn {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    padding: 0.28rem 0.65rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.ta-edit-btn:hover:not(:disabled) {
+    background: #dbeafe;
+}
+
+.ta-edit-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Save button (reusing existing .ta-save-btn, kept compact) */
+.ta-save-btn {
+    background: #2e7d32;
+    color: #fff;
+    border: none;
+    padding: 0.28rem 0.7rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.ta-save-btn:hover:not(:disabled) {
+    background: #1b5e20;
+}
+
+.ta-save-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Cancel button */
+.ta-cancel-btn {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    padding: 0.28rem 0.65rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.ta-cancel-btn:hover:not(:disabled) {
+    background: #e2e8f0;
+}
+
+.ta-cancel-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

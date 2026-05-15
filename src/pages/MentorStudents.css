@@ -1,0 +1,138 @@
+.mentor-students-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+.mentor-students-content {
+  flex: 1;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Header */
+.ms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.ms-title {
+  font-size: 24px;
+  margin-bottom: 4px;
+  color: #c62828;
+}
+
+.ms-subtitle {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* Pill on right */
+.ms-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #ffebee;
+  text-align: right;
+}
+
+.ms-pill-label {
+  display: block;
+  font-size: 11px;
+  color: #c62828;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.ms-pill-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #b71c1c;
+}
+
+/* Student list */
+.mentor-student-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+/* Student card */
+.mentor-student-card {
+  width: 100%;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.12s ease, box-shadow 0.12s ease,
+    border-color 0.12s ease;
+}
+
+.mentor-student-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  border-color: #ffcdd2;
+}
+
+.msc-main {
+  flex: 1;
+}
+
+.msc-name {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: #222222;
+}
+
+.msc-reg {
+  font-size: 13px;
+  color: #666666;
+}
+
+.msc-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin-left: 12px;
+}
+
+.msc-section {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ffebee;
+  color: #c62828;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.msc-link {
+  font-size: 12px;
+  color: #c62828;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mentor-students-content {
+    padding: 16px;
+  }
+
+  .ms-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .ms-pill {
+    align-self: stretch;
+    text-align: left;
+  }
+}

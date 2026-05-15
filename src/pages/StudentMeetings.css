@@ -1,0 +1,324 @@
+/* StudentMeetings Enhanced CSS */
+.student-meetings-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f0f4ff;
+}
+
+.student-meetings-content {
+  flex: 1;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+/* Header */
+.smg-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.smg-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin: 0;
+}
+
+.smg-subtitle {
+  color: #6b7280;
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+
+/* Stats row */
+.smg-stats-row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.smg-stat-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.smg-stat-chip span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.smg-stat-chip strong {
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* Filter tabs */
+.smg-filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.smg-tab {
+  padding: 0.3rem 0.85rem;
+  border-radius: 14px;
+  border: 1.5px solid #e5e7eb;
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.smg-tab:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.smg-tab.active {
+  background: #6366f1;
+  border-color: #6366f1;
+  color: #fff;
+}
+
+/* Status messages */
+.smg-status {
+  text-align: center;
+  padding: 2rem;
+  color: #9ca3af;
+}
+
+.smg-error {
+  color: #dc2626;
+}
+
+.smg-empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 3rem;
+}
+
+/* Cards list */
+.smg-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.smg-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: box-shadow 0.15s;
+}
+
+.smg-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.09);
+}
+
+.smg-card-open {
+  border-color: #c7d2fe;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.1);
+}
+
+/* Card top (button) */
+.smg-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  gap: 0.75rem;
+}
+
+.smg-card-top:hover {
+  background: #fafafe;
+}
+
+.smg-card-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.smg-status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  border: 1px solid;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.smg-card-topic {
+  font-weight: 700;
+  color: #1e1b4b;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.smg-card-meta {
+  display: flex;
+  gap: 0.65rem;
+  font-size: 0.78rem;
+  color: #6b7280;
+  flex-wrap: wrap;
+}
+
+.smg-card-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.smg-chevron {
+  font-size: 0.7rem;
+  color: #9ca3af;
+}
+
+.smg-feedback-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #6366f1;
+  flex-shrink: 0;
+}
+
+/* Expanded body */
+.smg-card-body {
+  padding: 0 1.25rem 1.25rem;
+  border-top: 1px solid #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  animation: slideDown 0.15s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.smg-detail-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  padding-top: 0.75rem;
+}
+
+.smg-detail-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #4b5563;
+  flex-shrink: 0;
+}
+
+.smg-detail-value {
+  font-size: 0.88rem;
+  color: #374151;
+}
+
+.smg-detail-value a {
+  color: #6366f1;
+}
+
+.smg-detail-section {
+  padding-top: 0.75rem;
+}
+
+.smg-detail-text {
+  font-size: 0.88rem;
+  color: #374151;
+  line-height: 1.6;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  margin-top: 0.35rem;
+}
+
+/* Feedback box - highlighted */
+.smg-feedback-box {
+  background: linear-gradient(135deg, #f0f4ff, #faf5ff);
+  border: 1.5px solid #c7d2fe;
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+
+.smg-feedback-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4338ca;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.smg-feedback-text {
+  font-size: 0.9rem;
+  color: #1e1b4b;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.smg-no-feedback {
+  font-size: 0.82rem;
+  color: #9ca3af;
+  font-style: italic;
+  padding-top: 0.5rem;
+}
+
+.smg-note {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .student-meetings-content {
+    padding: 1rem;
+  }
+
+  .smg-header {
+    flex-direction: column;
+  }
+
+  .smg-card-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

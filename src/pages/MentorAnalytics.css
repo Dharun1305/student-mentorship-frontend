@@ -1,0 +1,343 @@
+/* MentorAnalytics.css */
+.ma-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f0f2f8;
+}
+
+.ma-content {
+  flex: 1;
+  padding: 28px 32px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* ── Header ── */
+.ma-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.ma-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin: 0 0 4px 0;
+}
+
+.ma-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.ma-header-badge {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ── Loading ── */
+.ma-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #6366f1;
+  font-size: 15px;
+  margin-top: 60px;
+  justify-content: center;
+}
+
+.ma-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid #e0e7ff;
+  border-top-color: #6366f1;
+  border-radius: 50%;
+  animation: ma-spin 0.8s linear infinite;
+}
+
+@keyframes ma-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── KPI Row ── */
+.ma-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.ma-kpi-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 3px solid var(--accent, #6366f1);
+  transition: box-shadow 0.2s;
+}
+
+.ma-kpi-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.ma-kpi-icon {
+  font-size: 24px;
+}
+
+.ma-kpi-label {
+  display: block;
+  font-size: 11px;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.ma-kpi-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e1b4b;
+  line-height: 1;
+}
+
+/* ── Tabs ── */
+.ma-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  width: fit-content;
+}
+
+.ma-tab {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: capitalize;
+}
+
+.ma-tab:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.ma-tab.active {
+  background: #6366f1;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3);
+}
+
+/* ── Section ── */
+.ma-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ── Grid Layouts ── */
+.ma-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.ma-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 18px;
+}
+
+.ma-span-2 {
+  grid-column: span 2;
+}
+
+/* ── Card ── */
+.ma-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  transition: box-shadow 0.2s;
+}
+
+.ma-card:hover {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.ma-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+  margin: 0 0 14px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+/* ── Chart wrapper ── */
+.ma-chart-wrap {
+  position: relative;
+  height: 240px;
+}
+
+/* ── Table ── */
+.ma-table-wrap {
+  overflow-y: auto;
+  max-height: 240px;
+}
+
+.ma-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ma-table thead tr {
+  background: #f9fafb;
+}
+
+.ma-table th {
+  text-align: left;
+  padding: 8px 12px;
+  font-weight: 600;
+  color: #6b7280;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.ma-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #374151;
+}
+
+.ma-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ── Badge ── */
+.ma-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ma-badge.good {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.ma-badge.avg {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ma-badge.fail {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ── Progress bar ── */
+.ma-progress-wrap {
+  position: relative;
+  height: 16px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 100px;
+}
+
+.ma-progress-bar {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.5s ease;
+}
+
+.ma-progress-label {
+  position: absolute;
+  right: 6px;
+  top: 0;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #374151;
+}
+
+/* ── Empty note ── */
+.ma-empty-note {
+  color: #9ca3af;
+  font-size: 13px;
+  text-align: center;
+  padding: 30px 0;
+}
+
+/* ── Status text ── */
+.ma-status {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 40px;
+  font-size: 15px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .ma-grid-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ma-span-2 {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .ma-content {
+    padding: 16px;
+  }
+
+  .ma-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .ma-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .ma-span-2 {
+    grid-column: auto;
+  }
+
+  .ma-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ma-tabs {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}

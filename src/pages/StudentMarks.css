@@ -1,0 +1,277 @@
+/* StudentMarks Enhanced CSS */
+.student-marks-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f0f4ff;
+}
+
+.student-marks-content {
+  flex: 1;
+  padding: 2rem;
+  box-sizing: border-box;
+  max-width: 1100px;
+}
+
+/* Header */
+.sm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.sm-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin: 0;
+}
+
+.sm-subtitle {
+  color: #6b7280;
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+}
+
+/* Stats row */
+.sm-stats-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.sm-stat-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem 1.1rem;
+  border-radius: 12px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.sm-stat-chip span {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.sm-stat-chip strong {
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.sm-stat-avg {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.sm-stat-pass {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.sm-stat-fail {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.sm-status {
+  text-align: center;
+  padding: 2.5rem;
+  color: #9ca3af;
+}
+
+/* Main card */
+.sm-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.sm-card-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.sm-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin: 0 0 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.sm-sem-tag {
+  background: #ede9fe;
+  color: #6d28d9;
+  font-size: 0.72rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.sm-card-hint {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* Table wrapper */
+.sm-table-wrapper {
+  overflow-x: auto;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.87rem;
+}
+
+.marks-table thead tr {
+  background: #f8f7ff;
+}
+
+.marks-table th {
+  padding: 0.85rem 0.75rem;
+  font-weight: 700;
+  color: #4b5563;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+  border-bottom: 2px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.sm-th-subject {
+  text-align: left !important;
+  min-width: 200px;
+}
+
+.sm-th-num {
+  width: 36px;
+}
+
+.marks-table tbody tr {
+  border-bottom: 1px solid #f3f4f6;
+  transition: background 0.1s;
+}
+
+.marks-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.marks-table tbody tr:hover {
+  background: #fafafe;
+}
+
+.marks-table td {
+  padding: 0.75rem;
+  vertical-align: middle;
+}
+
+.sm-row-empty {
+  opacity: 0.6;
+}
+
+.sm-cell {
+  text-align: center;
+}
+
+.sm-cell-num {
+  color: #9ca3af;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.sm-cell-code {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.sm-cell-empty {
+  color: #d1d5db;
+}
+
+/* Score + grade in cell */
+.sm-title-cell {
+  text-align: left;
+  font-weight: 600;
+  color: #111827;
+}
+
+.sm-score {
+  font-weight: 700;
+  color: #1f2937;
+  display: block;
+  font-size: 0.95rem;
+}
+
+.sm-grade {
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: block;
+}
+
+/* Best score */
+.sm-best-cell {
+  background: #f0fdf4;
+}
+
+.sm-best-score {
+  font-weight: 800;
+  color: #059669;
+  font-size: 1rem;
+}
+
+/* Status badges */
+.sm-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.sm-badge-good {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.sm-badge-bad {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.sm-badge-pending {
+  background: #f3f4f6;
+  color: #9ca3af;
+}
+
+.info-note {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  border-top: 1px solid #f3f4f6;
+}
+
+@media (max-width: 768px) {
+  .student-marks-content {
+    padding: 1rem;
+  }
+
+  .sm-header {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,217 @@
+/* Page shell */
+.mp-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Header */
+.mp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mp-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #c62828;
+}
+
+.mp-subtitle {
+  font-size: 13px;
+  color: #666666;
+}
+
+.mp-status-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Main white card similar to student profile */
+.mp-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  padding: 24px 26px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(198, 40, 40, 0.08);
+}
+
+/* Left column */
+.mp-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 1px solid #f0f0f5;
+  padding-right: 24px;
+}
+
+.mp-avatar-wrapper {
+  margin-bottom: 10px;
+}
+
+.mp-avatar-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #c62828;
+  background: linear-gradient(135deg, #ffe5e5, #ffffff);
+}
+
+.mp-name {
+  margin-top: 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mp-role {
+  font-size: 13px;
+  color: #666666;
+}
+
+.mp-badges {
+  width: 100%;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mp-badge {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #fff5f5;
+  text-align: center;
+  font-size: 12px;
+  color: #c62828;
+}
+
+/* Right column */
+.mp-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.mp-section {
+  margin-bottom: 16px;
+}
+
+.mp-section h4 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+/* Grid of fields similar to student details */
+.mp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px 28px;
+}
+
+.mp-field {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.mp-field label {
+  font-weight: 600;
+  color: #b71c1c;
+  margin-bottom: 3px;
+}
+
+.mp-field input {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 8px 10px;
+  font-size: 13px;
+  background: #fafafa;
+  outline: none;
+}
+
+.mp-field input:focus:not(:disabled) {
+  border-color: #ef5350;
+  background: #ffffff;
+}
+
+.mp-field input:disabled {
+  color: #777777;
+  background: #f5f5f5;
+}
+
+/* Summary chips */
+.mp-summary-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.mp-chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.mp-chip-green {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.mp-chip-amber {
+  background: #fff8e1;
+  color: #ff8f00;
+}
+
+.mp-chip-red {
+  background: #ffebee;
+  color: #c62828;
+}
+
+/* Actions */
+.mp-actions {
+  margin-top: 6px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mp-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  background: #c62828;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+
+.mp-btn:hover {
+  background: #b71c1c;
+  box-shadow: 0 2px 6px rgba(198, 40, 40, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .mp-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .mp-left {
+    border-right: none;
+    border-bottom: 1px solid #f0f0f5;
+    padding-right: 0;
+    padding-bottom: 16px;
+  }
+}

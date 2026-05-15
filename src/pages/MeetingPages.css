@@ -1,0 +1,531 @@
+/* ═══════════════════════════════════════════════════════
+   MeetingPages.css — Shared styles for Schedule & Feedback
+   ═══════════════════════════════════════════════════════ */
+
+/* Page Header */
+.mp-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 1.75rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.mp-subtitle {
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin: 0.3rem 0 0;
+}
+
+.mp-stat-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.mp-stat-pill span {
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.mp-pill-blue {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+}
+
+.mp-pill-amber {
+    background: #fffbeb;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+.mp-pill-green {
+    background: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+/* Two-column layout */
+.mp-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .mp-two-col {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Card */
+.mp-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    padding: 1.5rem;
+}
+
+.mp-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin: 0 0 1.25rem;
+}
+
+/* Form */
+.mp-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.mp-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.mp-field label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #4b5563;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.mp-field input,
+.mp-field select,
+.mp-field textarea {
+    padding: 0.6rem 0.85rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #111827;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    font-family: inherit;
+}
+
+.mp-field input:focus,
+.mp-field select:focus,
+.mp-field textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.mp-field textarea {
+    resize: vertical;
+    line-height: 1.55;
+}
+
+/* Date + time in a row */
+.mp-field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+/* Mode toggle */
+.mp-mode-group {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.mp-mode-btn {
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    border: 2px solid #d1d5db;
+    background: #f9fafb;
+    color: #374151;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.mp-mode-btn:hover {
+    border-color: #6366f1;
+    color: #6366f1;
+}
+
+.mp-mode-btn.active {
+    background: #6366f1;
+    border-color: #6366f1;
+    color: #fff;
+}
+
+/* Status / success / error banner */
+.mp-status {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.mp-status-success {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.mp-status-error {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* Primary button */
+.mp-btn {
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+    margin-top: 0.25rem;
+}
+
+.mp-btn:hover:not(:disabled) {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.mp-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.mp-cancel-btn {
+    margin-top: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 6px;
+    border: 1.5px solid #fecaca;
+    background: #fef2f2;
+    color: #dc2626;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.mp-cancel-btn:hover {
+    background: #fee2e2;
+}
+
+/* Empty state */
+.mp-empty {
+    text-align: center;
+    color: #9ca3af;
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+
+/* ── Upcoming meetings list (Schedule page) ──────────── */
+.mp-upcoming-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-height: 520px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.mp-upcoming-card {
+    background: #f8f7ff;
+    border: 1px solid #e0e7ff;
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    transition: box-shadow 0.15s;
+}
+
+.mp-upcoming-card:hover {
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.12);
+}
+
+.mp-upcoming-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.3rem;
+}
+
+.mp-upcoming-name {
+    font-weight: 700;
+    color: #1e1b4b;
+    font-size: 0.95rem;
+}
+
+.mp-upcoming-reg {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.mp-upcoming-topic {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #4338ca;
+    margin-bottom: 0.4rem;
+}
+
+.mp-upcoming-meta {
+    display: flex;
+    gap: 0.75rem;
+    font-size: 0.78rem;
+    color: #6b7280;
+    flex-wrap: wrap;
+    margin-bottom: 0.3rem;
+}
+
+.mp-upcoming-note {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: 0.3rem 0 0;
+    font-style: italic;
+}
+
+/* Mode tag */
+.mp-mode-tag {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 10px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.mp-mode-tag[data-mode="Online"] {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.mp-mode-tag[data-mode="Offline"] {
+    background: #f0fdf4;
+    color: #166534;
+}
+
+.mp-mode-tag[data-mode="Hybrid"] {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+/* ── Meeting list (Feedback page) ────────────────────── */
+.mp-meetings-panel {
+    display: flex;
+    flex-direction: column;
+}
+
+.mp-filters {
+    margin-bottom: 0.9rem;
+}
+
+.mp-search {
+    width: 100%;
+    padding: 0.6rem 0.85rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    outline: none;
+    margin-bottom: 0.6rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+.mp-search:focus {
+    border-color: #6366f1;
+}
+
+.mp-filter-tabs {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.mp-tab {
+    padding: 0.25rem 0.7rem;
+    border-radius: 14px;
+    border: 1.5px solid #e5e7eb;
+    background: #f9fafb;
+    color: #6b7280;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.mp-tab:hover {
+    border-color: #6366f1;
+    color: #6366f1;
+}
+
+.mp-tab.active {
+    background: #6366f1;
+    border-color: #6366f1;
+    color: #fff;
+}
+
+.mp-meeting-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-height: 500px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.mp-meeting-row {
+    background: #fafafa;
+    border: 1.5px solid #f0f0f0;
+    border-radius: 10px;
+    padding: 0.75rem 0.9rem;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.15s;
+    width: 100%;
+}
+
+.mp-meeting-row:hover {
+    background: #f5f3ff;
+    border-color: #c7d2fe;
+}
+
+.mp-meeting-row.active {
+    background: #ede9fe;
+    border-color: #6366f1;
+}
+
+.mp-row-pending {
+    border-left: 3px solid #f59e0b;
+}
+
+.mp-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.25rem;
+}
+
+.mp-row-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.mp-row-name {
+    font-weight: 700;
+    color: #1e1b4b;
+    font-size: 0.88rem;
+}
+
+.mp-row-topic {
+    font-size: 0.78rem;
+    color: #6b7280;
+}
+
+.mp-row-right {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+}
+
+.mp-row-status {
+    padding: 0.15rem 0.5rem;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border: 1px solid;
+}
+
+.mp-row-pending-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f59e0b;
+    flex-shrink: 0;
+}
+
+.mp-row-meta {
+    display: flex;
+    gap: 0.6rem;
+    font-size: 0.72rem;
+    color: #9ca3af;
+    flex-wrap: wrap;
+}
+
+/* ── Feedback form meeting summary ───────────────────── */
+.mp-meeting-summary {
+    background: #f8f7ff;
+    border: 1px solid #e0e7ff;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.mp-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+
+.mp-summary-name {
+    font-weight: 700;
+    color: #1e1b4b;
+}
+
+.mp-summary-reg {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.mp-summary-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.2rem;
+    font-size: 0.78rem;
+    color: #6b7280;
+}
+
+.mp-summary-topic {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4338ca;
+    margin-bottom: 0.3rem;
+}
+
+.mp-summary-venue {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 0.3rem;
+}
+
+.mp-summary-note {
+    font-size: 0.8rem;
+    color: #374151;
+    background: #fff;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Char count */
+.mp-char-count {
+    font-size: 0.72rem;
+    color: #9ca3af;
+    text-align: right;
+}

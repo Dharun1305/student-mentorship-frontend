@@ -1,0 +1,232 @@
+/* AdminManageUsers.css */
+.amu-page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.amu-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.amu-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin: 0;
+}
+
+.amu-subtitle {
+    color: #6b7280;
+    margin: 0.25rem 0 0;
+    font-size: 0.9rem;
+}
+
+.amu-count-pill {
+    background: #ede9fe;
+    color: #6d28d9;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Filters */
+.amu-filters {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.amu-search {
+    flex: 1;
+    min-width: 220px;
+    padding: 0.65rem 1rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.amu-search:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.amu-role-filter {
+    padding: 0.65rem 1rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    outline: none;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Message */
+.amu-message {
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.amu-message-success {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.amu-message-error {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.amu-loading {
+    text-align: center;
+    padding: 3rem;
+    color: #9ca3af;
+}
+
+/* Table */
+.amu-table-wrapper {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+.amu-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+.amu-table thead tr {
+    background: #f8f7ff;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.amu-table th {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    font-weight: 700;
+    color: #4b5563;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.amu-table tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+    transition: background 0.1s;
+}
+
+.amu-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.amu-table tbody tr:hover {
+    background: #fafafa;
+}
+
+.amu-table td {
+    padding: 0.85rem 1rem;
+    color: #374151;
+    vertical-align: middle;
+}
+
+.amu-id {
+    color: #9ca3af;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.amu-name {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.amu-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.amu-email {
+    color: #6b7280;
+    font-size: 0.85rem;
+}
+
+.amu-details {
+    color: #6b7280;
+    font-size: 0.82rem;
+}
+
+.amu-date {
+    color: #9ca3af;
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+.amu-role-badge {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.amu-delete-btn {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 7px;
+    padding: 0.35rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.amu-delete-btn:hover:not(:disabled) {
+    background: #fee2e2;
+}
+
+.amu-delete-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.amu-protected {
+    font-size: 0.78rem;
+    color: #9ca3af;
+    font-style: italic;
+}
+
+.amu-empty {
+    text-align: center;
+    padding: 2.5rem;
+    color: #9ca3af;
+    font-size: 0.95rem;
+}

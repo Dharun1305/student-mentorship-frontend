@@ -1,0 +1,279 @@
+.mmarks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.mmarks-subtitle {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* Pill */
+.mmarks-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #ffebee;
+  text-align: right;
+}
+
+.mmarks-pill-label {
+  display: block;
+  font-size: 11px;
+  color: #c62828;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.mmarks-pill-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #b71c1c;
+}
+
+/* Two-column layout */
+.mmarks-grid {
+  display: grid;
+  grid-template-columns: minmax(230px, 280px) 1fr;
+  gap: 16px;
+}
+
+/* Left column: students */
+.mmarks-left {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  border: 1px solid #ffcccc;
+  box-shadow: 0 1px 6px rgba(255, 0, 0, 0.08);
+}
+
+.mmarks-left-title {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #c62828;
+}
+
+.mmarks-student-list {
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.mm-student {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  text-align: left;
+  background: #fafafa;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: background-color 0.12s ease, transform 0.08s ease,
+    box-shadow 0.12s ease;
+}
+
+.mm-student:hover {
+  background: #ffe5e5;
+  transform: translateY(-1px);
+  box-shadow: 0 1px 4px rgba(255, 0, 0, 0.16);
+}
+
+.mm-student.active {
+  background: #ffcdd2;
+}
+
+.mm-student-name {
+  font-size: 14px;
+  color: #222222;
+}
+
+.mm-student-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mm-student-reg {
+  font-size: 12px;
+  color: #666666;
+}
+
+.mm-sem-badge {
+  font-size: 10px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #ffe0e0;
+  color: #c62828;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.mm-empty-left {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #c62828;
+}
+
+/* Right column: form */
+.mmarks-right {
+  display: flex;
+  align-items: stretch;
+}
+
+.mmarks-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  border: 1px solid #ffcccc;
+  box-shadow: 0 1px 6px rgba(255, 0, 0, 0.08);
+}
+
+.mmarks-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.mmarks-semester-pill {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #c62828, #e53935);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.mmarks-right-title {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.mmarks-right-sub {
+  font-size: 12px;
+  color: #757575;
+  margin-bottom: 0;
+}
+
+.mmarks-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.mmarks-field label {
+  font-weight: 600;
+  color: #b71c1c;
+  margin-bottom: 4px;
+}
+
+.mmarks-field input {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 8px 10px;
+  font-size: 13px;
+  outline: none;
+  background: #fafafa;
+}
+
+.mmarks-field input:focus {
+  border-color: #ef5350;
+  background: #ffffff;
+}
+
+.mmarks-select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  font-size: 13px;
+  background: #fafafa;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23666' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.mmarks-select:focus {
+  border-color: #ef5350;
+  background-color: #ffffff;
+}
+
+.mmarks-loading {
+  padding: 10px;
+  font-size: 12px;
+  color: #999;
+  font-style: italic;
+}
+
+.mmarks-hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #999;
+}
+
+/* Button */
+.mmarks-btn {
+  margin-top: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #c62828;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+
+.mmarks-btn:hover {
+  background: #b71c1c;
+  box-shadow: 0 2px 6px rgba(198, 40, 40, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Empty state on right */
+.mm-select-text {
+  flex: 1;
+  border-radius: 12px;
+  border: 1px dashed #ffcdd2;
+  background: #fff5f5;
+  padding: 20px;
+  font-size: 13px;
+  color: #c62828;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mmarks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mmarks-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .mmarks-pill {
+    align-self: stretch;
+    text-align: left;
+  }
+}

@@ -1,0 +1,189 @@
+/* AdminDashboard.css */
+.adm-page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.adm-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.adm-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin: 0;
+}
+
+.adm-subtitle {
+    color: #6b7280;
+    margin: 0.25rem 0 0;
+}
+
+.adm-badge {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #fff;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.adm-loading {
+    text-align: center;
+    padding: 3rem;
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+/* KPI grid */
+.adm-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.adm-kpi-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.25rem 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.adm-kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.adm-kpi-icon {
+    font-size: 1.8rem;
+}
+
+.adm-kpi-value {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.adm-kpi-label {
+    font-size: 0.78rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Quick actions */
+.adm-section-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #374151;
+    margin: 0 0 1rem;
+}
+
+.adm-actions-section {
+    margin-bottom: 2rem;
+}
+
+.adm-action-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.adm-action-card {
+    background: #fff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.adm-action-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.adm-action-create:hover {
+    border-color: #6366f1;
+}
+
+.adm-action-bulk:hover {
+    border-color: #f59e0b;
+}
+
+.adm-action-manage:hover {
+    border-color: #10b981;
+}
+
+.adm-action-icon {
+    font-size: 1.8rem;
+}
+
+.adm-action-card strong {
+    font-size: 1rem;
+    color: #111827;
+}
+
+.adm-action-card p {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Info card */
+.adm-info-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.adm-info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.adm-info-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 0.9rem;
+    color: #374151;
+}
+
+.adm-info-list li:last-child {
+    border-bottom: none;
+}
+
+.adm-info-list strong {
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .adm-action-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .adm-kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

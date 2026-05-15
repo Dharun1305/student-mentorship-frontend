@@ -1,0 +1,18 @@
+.mentor-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb; /* same as other mentor pages */
+}
+
+.mentor-content {
+  flex: 1;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+  .mentor-content {
+    padding: 16px;
+  }
+}

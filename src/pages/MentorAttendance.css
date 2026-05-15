@@ -1,0 +1,92 @@
+/* MentorAttendance.css */
+
+.ma-avg-pill {
+    display: inline-block;
+    padding: 0.3rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.ma-avg-good {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ma-avg-warn {
+    background: #fef9c3;
+    color: #a16207;
+}
+
+.ma-avg-bad {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* KPI row inside card */
+.ma-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.ma-kpi {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.ma-kpi-label {
+    font-size: 0.75rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.ma-kpi-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.ma-good {
+    color: #16a34a;
+}
+
+.ma-bad {
+    color: #dc2626;
+}
+
+/* Badges */
+.ma-badge {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.ma-badge-good {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ma-badge-warn {
+    background: #fef9c3;
+    color: #a16207;
+}
+
+.ma-badge-bad {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ma-badge-none {
+    background: #f1f5f9;
+    color: #94a3b8;
+}

@@ -1,0 +1,230 @@
+/* StudentAttendance.css */
+
+.sa-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.sa-content {
+    flex: 1;
+    padding: 2rem 2.5rem;
+    overflow-y: auto;
+}
+
+/* Header */
+.sa-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.75rem;
+}
+
+.sa-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 0.4rem;
+}
+
+.sa-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+
+.sa-status {
+    color: #64748b;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+/* KPI row */
+.sa-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.sa-kpi-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.sa-kpi-label {
+    font-size: 0.75rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.sa-kpi-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.sa-good {
+    color: #16a34a;
+}
+
+.sa-warn {
+    color: #ca8a04;
+}
+
+.sa-bad {
+    color: #dc2626;
+}
+
+/* Subject cards */
+.sa-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin-bottom: 1.25rem;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.sa-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1.25rem;
+    border-bottom: 1px solid #f1f5f9;
+    background: #f8fafc;
+}
+
+.sa-subject-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.sa-avg-pill {
+    display: inline-block;
+    padding: 0.2rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.sa-avg-good {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.sa-avg-warn {
+    background: #fef9c3;
+    color: #a16207;
+}
+
+.sa-avg-bad {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* Table */
+.sa-table-wrap {
+    overflow-x: auto;
+    padding: 0 1.25rem 1rem;
+}
+
+.sa-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+    margin-top: 0.75rem;
+}
+
+.sa-table th {
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.sa-table td {
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid #f8fafc;
+    color: #334155;
+}
+
+.sa-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.sa-num {
+    color: #94a3b8;
+    font-size: 0.8rem;
+}
+
+.sa-score {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.sa-note {
+    font-size: 0.8rem;
+    color: #64748b;
+    max-width: 200px;
+}
+
+.sa-dash {
+    color: #cbd5e1;
+}
+
+/* Badges */
+.sa-badge {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.sa-badge-good {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.sa-badge-warn {
+    background: #fef9c3;
+    color: #a16207;
+}
+
+.sa-badge-bad {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.sa-badge-none {
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+.sa-empty {
+    padding: 2rem;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.sa-info-note {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    margin-top: 0.5rem;
+    padding: 0 0.25rem;
+}

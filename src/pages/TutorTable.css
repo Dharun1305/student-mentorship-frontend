@@ -1,0 +1,154 @@
+/* Title (keep, just used inside header now) */
+.tutor-title {
+  font-size: 24px;
+  margin-bottom: 4px;
+  color: #2e7d32;
+}
+
+/* Shared tutor header + pill */
+.tutor-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tutor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tutor-subtitle {
+  font-size: 13px;
+  color: #666666;
+}
+
+.tutor-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Table card wrapper */
+.t-table-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Existing table styles */
+.t-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.t-table th,
+.t-table td {
+  border: 1px solid #dde3f0;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.t-table th {
+  background-color: #e8f5e9;
+  text-align: left;
+  color: #2e7d32;
+}
+
+.t-table tbody tr:nth-child(even) {
+  background: #f9fafc;
+}
+
+.t-table tbody tr:hover {
+  background: #f1f8f2;
+}
+
+/* Form card + fields for assignments page */
+.t-form-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 14px;
+}
+
+.tutor-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: flex-end;
+}
+
+.t-form-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+  font-size: 13px;
+}
+
+.t-form-field label {
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 3px;
+}
+
+.t-form-field input,
+.t-form-field select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #c7cfe6;
+  font-size: 14px;
+  background: #fafafa;
+  outline: none;
+}
+
+.t-form-field input:focus,
+.t-form-field select:focus {
+  border-color: #66bb6a;
+  background: #ffffff;
+}
+
+/* Green primary button */
+.t-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  background: #2e7d32;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.1s ease;
+}
+
+.t-btn:hover {
+  background: #1b5e20;
+  box-shadow: 0 2px 6px rgba(46, 125, 50, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .tutor-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .tutor-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .t-btn {
+    align-self: flex-start;
+  }
+}
